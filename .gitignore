@@ -1,0 +1,66 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Env files
+.env
+.env.*
+.env.local
+.env.*.local
+server/.env
+server/.env.*
+server/.env.local
+server/.env.*.local
+server/keys/
+
+# Keys and credentials (generic patterns)
+*service-account*.json
+*serviceAccount*.json
+*-credentials.json
+firebase-debug.log
+
+# Logs and caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env files (do not commit secrets)
+.env
+.env.*.local
+server/.env*
+server/*.log

@@ -1,0 +1,25 @@
+Artisan Hub Backup - 2025-09-03
+================================
+Snapshot of key source files after recent changes (INR currency, image upload preview, ProductContext refactor, settings panel, language selector redesign).
+
+Included Files:
+- package.json
+- src/App.jsx
+- src/main.jsx
+- src/context/productContextCore.js
+- src/context/ProductContext.jsx
+- src/context/LanguageContext.jsx
+- src/context/AuthContext.jsx
+- src/pages/Home.jsx
+- src/pages/Profile.jsx
+- src/components/LanguageSelector.jsx
+- src/components/LanguageSelector.css
+- src/components/InitialAuth.jsx
+
+--- package.json ---
+(see original file in repo)
+
+--- src/App.jsx ---
+(backup omitted for brevity)
+
+NOTE: For a comprehensive full-code backup, create a git commit or archive the entire directory.
