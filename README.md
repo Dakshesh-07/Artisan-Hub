@@ -19,7 +19,7 @@ AI-powered marketplace assistant for artisan sellers. It helps artisans craft a 
 - Frontend: `React 19`, `Vite 7`, `React Router`, Context API, Lucide Icons.
 - Styling: Tailwind CSS 4 + PostCSS + custom CSS modules.
 - Data/Auth: Firebase (Auth, Firestore, Storage; Analytics guarded at runtime).
-- AI: Google Generative Language API (Gemini) via browser key or secure Vertex proxy server.
+- AI: Google Generative Language API (Gemini) via browser key or secure Vertex proxy server,Vertex AI and Vision AI.
 - Dev server proxy: Vite proxies `'/api'` → `http://localhost:8787`.
 
 
